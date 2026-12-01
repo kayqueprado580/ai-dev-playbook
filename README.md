@@ -43,7 +43,7 @@ perguntas (gate)
 ## O que isto **não** é
 
 - Não é boilerplate de produto
-- Não contém código, dados ou docs de empresas onde trabalho
+- Não contém código, dados ou docs
 - Não substitui CI, code review humano nem ownership de negócio
 
 ## Autor

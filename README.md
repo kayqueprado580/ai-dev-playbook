@@ -2,8 +2,6 @@
 
 Playbook pessoal de **como eu desenvolvo com agentes de IA** (Cursor e similares): spec antes de código, autorização humana, memória entre sessões e documentação que sobrevive ao chat.
 
-> Isto é **método**, não código de cliente. Use em qualquer stack (Laravel, Nest, Node, etc.).
-
 ## Por que existe
 
 Agente sem processo vira vibe-coding. Este repo documenta o sistema que uso em projetos reais:
